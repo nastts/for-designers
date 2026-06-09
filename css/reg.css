@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Doppio+One&display=swap');
+
+*{
+    font-family: "Doppio One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --background: #BCD9E8;
+    --text: #162A55;
+}
+body{
+    background-color: var(--background);
+}
+.login{
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+}
+p{
+    color: var(--text);
+    margin-bottom: 5%;
+}
+h1{
+    color: var(--text);
+    margin-bottom: 5%;
+    font-size: 50px;
+    transition: 0.2s ease;
+}
+h1:hover{
+    font-size: 55px;
+}
+.options{
+    display: flex;
+    gap: 10px;
+}
+.signup{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+main{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input{
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+}
+input::placeholder{
+    color: var(--text);
+    text-align: center;
+    opacity: 50%;
+}
+
+button{
+    background-color: var(--text);
+    color: var(--background);
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    font-size: large;
+}
+

@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Doppio+One&display=swap');
+
+*{
+    font-family: "Doppio One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --background: #BCD9E8;
+    --text: #162A55;
+}
+
+.header{
+    background-color: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navigation{
+    display: flex;
+    align-items: center;
+    gap: 100%;
+
+}
+.navigation > a{
+    text-decoration: none;
+    color: var(--text);
+    font-size: 20px;
+}
+
+
+h1{
+    color: var(--text);
+    text-align: center;
+}
+#colorDisplay{
+    color: var(--text);
+    text-align: center;
+    font-size: 30px;
+}
+#message{
+    color: var(--text);
+    text-align: center;
+    font-size: 30px;
+}
+#game{
+    margin: 20px auto;
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: 225px 225px 225px;
+}
+
+#reset{
+    background-color: var(--background);
+    color: var(--text);
+    height: 50px;
+    width: 200px;
+    border: none;
+    border-radius: 20px;
+    font-weight: 900;
+    font-size: 20px;
+    text-align: center;
+    margin: auto
+}
+.option{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+
+}
+.btn{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main.preload * {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.main.loaded * {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.score{
+    text-align: center;
+    color: var(--text);
+    font-size: 30px;
+}

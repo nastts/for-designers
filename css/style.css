@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Doppio+One&display=swap');
+
+*{
+    font-family: "Doppio One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --background: #BCD9E8;
+    --text: #162A55;
+}
+
+/*header(all pages)*/
+.header{
+    background-color: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navigation{
+    display: flex;
+    align-items: center;
+    gap: 100%;
+
+}
+.navigation > a{
+    text-decoration: none;
+    color: var(--text);
+    font-size: 20px;
+}
+
+/*main(index.html)*/
+.menu{
+    width: 100%;
+}
+.menu.preload * {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.menu.loaded * {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.main-options{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 50px;
+    margin-bottom: 5%;
+}
+
+.main-options-a > img{
+    max-width: 100%;
+    height: auto;
+}
+.main-option > p{
+    margin-top: 3%;
+    font-size: 20px;
+    color: var(--text);
+}
+h1{
+    color: var(--text);
+    margin-top: 3%;
+    text-align: center;
+}
+footer > p{
+    color: var(--text);
+}
+
+.main-option{
+    transition: transform 0.5s ease;
+}
+.main-option:hover{
+    transform: scale(1.04);
+}

@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Doppio+One&display=swap');
+
+*{
+    font-family: "Doppio One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'  width='40' height='48' viewport='0 0 100 100' style='fill:black;font-size:24px;'><text y='50%'>✍️</text></svg>") 5 25,auto;
+}
+:root{
+    --background: #BCD9E8;
+    --text: #162A55;
+}
+.draw{
+    display: flex;
+    flex-direction: column;
+}
+.draw.active{
+    background-color: #8fc6e2;
+}
+.eraser{
+    width: 50px;
+    height: 50px;
+    background-color: var(--background);
+    border: none;
+}
+.eraser.active{
+    background-color: #8fc6e2;
+}
+.download{
+    width: 50px;
+    height: 50px;
+    background-color: var(--background);
+    border: none;
+}
+.download.active{
+    background-color: #8fc6e2;
+}
+.paint{
+    width: 50px;
+    height: 50px;
+    background-color: var(--background);
+    border: none;
+}
+.tools{
+    display: flex;
+    justify-content: center;
+    background-color: var(--background);
+}
+canvas{
+    background-color: white;
+}
